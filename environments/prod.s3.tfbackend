@@ -1,0 +1,4 @@
+# Replace bucket with the name you created via bootstrap.
+bucket = "REPLACE-WITH-YOUR-STATE-BUCKET"
+key = "prod/eks/terraform.tfstate"
+region = "us-east-1"

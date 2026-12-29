@@ -1,0 +1,11 @@
+**/.terraform/
+**/*.tfstate
+**/*.tfstate.*
+**/*.tfplan
+**/crash.log
+**/crash.*.log
+*.tfvars.local
+*.auto.tfvars
+*.auto.tfvars.json
+# Keep environment example tfvars and lock files in Git.
+# Do not commit .terraform/ or any backend credential files.
